@@ -1,0 +1,57 @@
+{
+  "id": "liaoning-light",
+  "label": "辽宁 · 红海滩（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F7EEEC",
+    "foreground": "#25282B",
+    "primary": "#7E6223",
+    "primaryForeground": "#F7EEEC",
+    "codeForeground": "#2B6A96",
+    "sidebar": "#F3E4E4D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#7E62231F",
+    "border": "#25282B24",
+    "cardBorder": "#7E62232E",
+    "link": "#2B6A96",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#F3E4E4",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25282B4D",
+    "cardBorderStrong": "#7E62234D"
+  },
+  "syntax": {
+    "comment": "#535456",
+    "punctuation": "#5A5A5B",
+    "property": "#2B6A96",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#7E6223",
+    "constant": "#862C3F",
+    "number": "#862C3F",
+    "string": "#B02D47",
+    "attrName": "#8D2C40",
+    "builtin": "#2A5D81",
+    "operator": "#4F5052",
+    "variable": "#25282B",
+    "attrValue": "#B02D47",
+    "keyword": "#7E6223",
+    "function": "#2B6A96",
+    "className": "#295371",
+    "regex": "#635125"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/liaoning-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/liaoning-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

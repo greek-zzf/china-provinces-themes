@@ -1,0 +1,57 @@
+{
+  "id": "shaanxi-dark",
+  "label": "陕西 · 长安灯火（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#15100D",
+    "foreground": "#E8E7E7",
+    "primary": "#E6B858",
+    "primaryForeground": "#15100D",
+    "codeForeground": "#9AA566",
+    "sidebar": "#110D0AD9",
+    "card": "#201B18DE",
+    "homeGlow": "#E6B8581F",
+    "border": "#E8E7E724",
+    "cardBorder": "#E6B8582E",
+    "link": "#9AA566",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#110D0A",
+    "cardStrong": "#231E1C",
+    "borderStrong": "#E8E7E74D",
+    "cardBorderStrong": "#E6B8584D"
+  },
+  "syntax": {
+    "comment": "#979493",
+    "punctuation": "#B3B1B0",
+    "property": "#9AA566",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#E6B858",
+    "constant": "#E88B7C",
+    "number": "#E88B7C",
+    "string": "#E8634E",
+    "attrName": "#E88474",
+    "builtin": "#AAB280",
+    "operator": "#BEBCBB",
+    "variable": "#E8E7E7",
+    "attrValue": "#E8634E",
+    "keyword": "#E6B858",
+    "function": "#9AA566",
+    "className": "#B5BC93",
+    "regex": "#E7C683"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/shaanxi-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/shaanxi-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "shanxi-dark",
+  "label": "山西 · 平遥琉璃（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1B1612",
+    "foreground": "#E8E8E7",
+    "primary": "#E2B04A",
+    "primaryForeground": "#1B1612",
+    "codeForeground": "#D0866B",
+    "sidebar": "#16120ED9",
+    "card": "#25201DDE",
+    "homeGlow": "#E2B04A1F",
+    "border": "#E8E8E724",
+    "cardBorder": "#E2B04A2E",
+    "link": "#D0866B",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#16120E",
+    "cardStrong": "#292420",
+    "borderStrong": "#E8E8E74D",
+    "cardBorderStrong": "#E2B04A4D"
+  },
+  "syntax": {
+    "comment": "#9E9C9A",
+    "punctuation": "#B5B4B2",
+    "property": "#D0866B",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#E2B04A",
+    "constant": "#7CC3C9",
+    "number": "#7CC3C9",
+    "string": "#4DB3BC",
+    "attrName": "#74C0C7",
+    "builtin": "#D59A84",
+    "operator": "#BFBEBC",
+    "variable": "#E8E8E7",
+    "attrValue": "#4DB3BC",
+    "keyword": "#E2B04A",
+    "function": "#D0866B",
+    "className": "#D8A896",
+    "regex": "#E4C179"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/shanxi-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/shanxi-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

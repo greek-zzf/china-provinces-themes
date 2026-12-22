@@ -1,0 +1,57 @@
+{
+  "id": "heilongjiang-dark",
+  "label": "黑龙江 · 冰城极光（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#08121C",
+    "foreground": "#E6E7E8",
+    "primary": "#5EE6A8",
+    "primaryForeground": "#08121C",
+    "codeForeground": "#7CC7F0",
+    "sidebar": "#060E16D9",
+    "card": "#131D26DE",
+    "homeGlow": "#5EE6A81F",
+    "border": "#E6E7E824",
+    "cardBorder": "#5EE6A82E",
+    "link": "#7CC7F0",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#060E16",
+    "cardStrong": "#17202A",
+    "borderStrong": "#E6E7E84D",
+    "cardBorderStrong": "#5EE6A84D"
+  },
+  "syntax": {
+    "comment": "#909599",
+    "punctuation": "#AEB2B5",
+    "property": "#7CC7F0",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#5EE6A8",
+    "constant": "#C2B2F8",
+    "number": "#C2B2F8",
+    "string": "#B39BFF",
+    "attrName": "#C0AEF9",
+    "builtin": "#91CDEE",
+    "operator": "#BABCBF",
+    "variable": "#E6E7E8",
+    "attrValue": "#B39BFF",
+    "keyword": "#5EE6A8",
+    "function": "#7CC7F0",
+    "className": "#A1D2ED",
+    "regex": "#87E6BB"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/heilongjiang-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/heilongjiang-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

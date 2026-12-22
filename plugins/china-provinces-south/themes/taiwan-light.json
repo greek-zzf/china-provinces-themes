@@ -1,0 +1,57 @@
+{
+  "id": "taiwan-light",
+  "label": "台湾 · 阿里山云海（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F1F6F2",
+    "foreground": "#25292C",
+    "primary": "#28734A",
+    "primaryForeground": "#F1F6F2",
+    "codeForeground": "#006D99",
+    "sidebar": "#E7EFEAD9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#28734A1F",
+    "border": "#25292C24",
+    "cardBorder": "#28734A2E",
+    "link": "#006D99",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#E7EFEA",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25292C4D",
+    "cardBorderStrong": "#28734A4D"
+  },
+  "syntax": {
+    "comment": "#525658",
+    "punctuation": "#585C5E",
+    "property": "#006D99",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#28734A",
+    "constant": "#79491B",
+    "number": "#79491B",
+    "string": "#9D5714",
+    "attrName": "#7F4C1A",
+    "builtin": "#075F83",
+    "operator": "#4E5254",
+    "variable": "#25292C",
+    "attrValue": "#9D5714",
+    "keyword": "#28734A",
+    "function": "#006D99",
+    "className": "#0D5573",
+    "regex": "#275D41"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/taiwan-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/taiwan-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

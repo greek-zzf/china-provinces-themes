@@ -1,0 +1,57 @@
+{
+  "id": "henan-light",
+  "label": "河南 · 洛阳牡丹（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F6EFEA",
+    "foreground": "#25282B",
+    "primary": "#B03368",
+    "primaryForeground": "#F6EFEA",
+    "codeForeground": "#00725A",
+    "sidebar": "#F2E6E3D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#B033681F",
+    "border": "#25282B24",
+    "cardBorder": "#B033682E",
+    "link": "#00725A",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#F2E6E3",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25282B4D",
+    "cardBorderStrong": "#B033684D"
+  },
+  "syntax": {
+    "comment": "#535455",
+    "punctuation": "#595A5B",
+    "property": "#00725A",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#B03368",
+    "constant": "#664E34",
+    "number": "#664E34",
+    "string": "#825F38",
+    "attrName": "#6B5135",
+    "builtin": "#076351",
+    "operator": "#4F5051",
+    "variable": "#25282B",
+    "attrValue": "#825F38",
+    "keyword": "#B03368",
+    "function": "#00725A",
+    "className": "#0D584A",
+    "regex": "#863056"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/henan-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/henan-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "sichuan-light",
+  "label": "四川 · 熊猫竹海（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F2F6EF",
+    "foreground": "#25292C",
+    "primary": "#2A7A36",
+    "primaryForeground": "#F2F6EF",
+    "codeForeground": "#B03A36",
+    "sidebar": "#E8F0E6D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#2A7A361F",
+    "border": "#25292C24",
+    "cardBorder": "#2A7A362E",
+    "link": "#B03A36",
+    "success": "#1E7A4C",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#E8F0E6",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25292C4D",
+    "cardBorderStrong": "#2A7A364D"
+  },
+  "syntax": {
+    "comment": "#525657",
+    "punctuation": "#585C5D",
+    "property": "#B03A36",
+    "deleted": "#B3261E",
+    "inserted": "#1E7A4C",
+    "tag": "#2A7A36",
+    "constant": "#0B5B6E",
+    "number": "#0B5B6E",
+    "string": "#00708B",
+    "attrName": "#095E73",
+    "builtin": "#943734",
+    "operator": "#4E5253",
+    "variable": "#25292C",
+    "attrValue": "#00708B",
+    "keyword": "#2A7A36",
+    "function": "#B03A36",
+    "className": "#7F3432",
+    "regex": "#286233"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/sichuan-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/sichuan-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

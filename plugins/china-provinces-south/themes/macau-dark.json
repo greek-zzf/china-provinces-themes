@@ -1,0 +1,57 @@
+{
+  "id": "macau-dark",
+  "label": "澳门 · 葡韵街巷（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#121422",
+    "foreground": "#E7E8E9",
+    "primary": "#6E9BF5",
+    "primaryForeground": "#121422",
+    "codeForeground": "#86CFAE",
+    "sidebar": "#0E101BD9",
+    "card": "#1D1F2CDE",
+    "homeGlow": "#6E9BF51F",
+    "border": "#E7E8E924",
+    "cardBorder": "#6E9BF52E",
+    "link": "#86CFAE",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#0E101B",
+    "cardStrong": "#20222F",
+    "borderStrong": "#E7E8E94D",
+    "cardBorderStrong": "#6E9BF54D"
+  },
+  "syntax": {
+    "comment": "#9A9BA1",
+    "punctuation": "#B2B3B7",
+    "property": "#86CFAE",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#6E9BF5",
+    "constant": "#EFCD7C",
+    "number": "#EFCD7C",
+    "string": "#F2C14E",
+    "attrName": "#EFCB75",
+    "builtin": "#99D4BA",
+    "operator": "#BCBEC1",
+    "variable": "#E7E8E9",
+    "attrValue": "#F2C14E",
+    "keyword": "#6E9BF5",
+    "function": "#86CFAE",
+    "className": "#A8D8C3",
+    "regex": "#92B2F1"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/macau-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/macau-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

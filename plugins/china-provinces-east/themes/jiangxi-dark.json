@@ -1,0 +1,57 @@
+{
+  "id": "jiangxi-dark",
+  "label": "江西 · 青花瓷韵（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0E1424",
+    "foreground": "#E7E8E9",
+    "primary": "#7AA6F5",
+    "primaryForeground": "#0E1424",
+    "codeForeground": "#3CADB1",
+    "sidebar": "#0B101DD9",
+    "card": "#191F2EDE",
+    "homeGlow": "#7AA6F51F",
+    "border": "#E7E8E924",
+    "cardBorder": "#7AA6F52E",
+    "link": "#3CADB1",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#0B101D",
+    "cardStrong": "#1C2231",
+    "borderStrong": "#E7E8E94D",
+    "cardBorderStrong": "#7AA6F54D"
+  },
+  "syntax": {
+    "comment": "#999BA1",
+    "punctuation": "#B1B3B8",
+    "property": "#3CADB1",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#7AA6F5",
+    "constant": "#9EE0F8",
+    "number": "#9EE0F8",
+    "string": "#7FDDFF",
+    "attrName": "#99E0FA",
+    "builtin": "#5EB9BC",
+    "operator": "#BCBEC2",
+    "variable": "#E7E8E9",
+    "attrValue": "#7FDDFF",
+    "keyword": "#7AA6F5",
+    "function": "#3CADB1",
+    "className": "#78C2C5",
+    "regex": "#9BBAF1"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/jiangxi-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/jiangxi-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "jiangsu-dark",
+  "label": "江苏 · 园林听雨（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#121619",
+    "foreground": "#E7E8E8",
+    "primary": "#86BF85",
+    "primaryForeground": "#121619",
+    "codeForeground": "#74BFED",
+    "sidebar": "#0E1214D9",
+    "card": "#1D2023DE",
+    "homeGlow": "#86BF851F",
+    "border": "#E7E8E824",
+    "cardBorder": "#86BF852E",
+    "link": "#74BFED",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#0E1214",
+    "cardStrong": "#202427",
+    "borderStrong": "#E7E8E84D",
+    "cardBorderStrong": "#86BF854D"
+  },
+  "syntax": {
+    "comment": "#9A9C9D",
+    "punctuation": "#B2B4B4",
+    "property": "#74BFED",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#86BF85",
+    "constant": "#EFAC82",
+    "number": "#EFAC82",
+    "string": "#F29257",
+    "attrName": "#EFA87B",
+    "builtin": "#8BC7EC",
+    "operator": "#BCBEBF",
+    "variable": "#E7E8E8",
+    "attrValue": "#F29257",
+    "keyword": "#86BF85",
+    "function": "#74BFED",
+    "className": "#9CCDEB",
+    "regex": "#A3CBA3"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/jiangsu-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/jiangsu-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

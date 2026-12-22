@@ -1,0 +1,57 @@
+{
+  "id": "shanghai-dark",
+  "label": "上海 · 外滩梧桐（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0D0F1A",
+    "foreground": "#E7E7E8",
+    "primary": "#DDB86E",
+    "primaryForeground": "#0D0F1A",
+    "codeForeground": "#6E9BEA",
+    "sidebar": "#0A0C15D9",
+    "card": "#181A24DE",
+    "homeGlow": "#DDB86E1F",
+    "border": "#E7E7E824",
+    "cardBorder": "#DDB86E2E",
+    "link": "#6E9BEA",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#0A0C15",
+    "cardStrong": "#1C1D28",
+    "borderStrong": "#E7E7E84D",
+    "cardBorderStrong": "#DDB86E4D"
+  },
+  "syntax": {
+    "comment": "#939399",
+    "punctuation": "#B0B1B4",
+    "property": "#6E9BEA",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#DDB86E",
+    "constant": "#E294C1",
+    "number": "#E294C1",
+    "string": "#E070B0",
+    "attrName": "#E28EBE",
+    "builtin": "#86AAEA",
+    "operator": "#BBBCBF",
+    "variable": "#E7E7E8",
+    "attrValue": "#E070B0",
+    "keyword": "#DDB86E",
+    "function": "#6E9BEA",
+    "className": "#98B6E9",
+    "regex": "#E0C693"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/shanghai-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/shanghai-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

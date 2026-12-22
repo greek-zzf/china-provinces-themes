@@ -1,0 +1,57 @@
+{
+  "id": "qinghai-dark",
+  "label": "青海 · 天空之镜（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0C1522",
+    "foreground": "#E7E8E9",
+    "primary": "#55C8EC",
+    "primaryForeground": "#0C1522",
+    "codeForeground": "#F2C94C",
+    "sidebar": "#0A111BD9",
+    "card": "#17202CDE",
+    "homeGlow": "#55C8EC1F",
+    "border": "#E7E8E924",
+    "cardBorder": "#55C8EC2E",
+    "link": "#F2C94C",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#0A111B",
+    "cardStrong": "#1B232F",
+    "borderStrong": "#E7E8E94D",
+    "cardBorderStrong": "#55C8EC4D"
+  },
+  "syntax": {
+    "comment": "#989CA1",
+    "punctuation": "#B0B3B7",
+    "property": "#F2C94C",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#55C8EC",
+    "constant": "#BDC4E6",
+    "number": "#BDC4E6",
+    "string": "#ABB5E5",
+    "attrName": "#BAC2E6",
+    "builtin": "#F0CF6B",
+    "operator": "#BBBEC1",
+    "variable": "#E7E8E9",
+    "attrValue": "#ABB5E5",
+    "keyword": "#55C8EC",
+    "function": "#F2C94C",
+    "className": "#EED483",
+    "regex": "#81D2EB"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/qinghai-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/qinghai-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

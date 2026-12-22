@@ -1,0 +1,57 @@
+{
+  "id": "chongqing-dark",
+  "label": "重庆 · 山城雾夜（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#120E14",
+    "foreground": "#E7E7E8",
+    "primary": "#F2B544",
+    "primaryForeground": "#120E14",
+    "codeForeground": "#9B97CE",
+    "sidebar": "#0E0B10D9",
+    "card": "#1D191FDE",
+    "homeGlow": "#F2B5441F",
+    "border": "#E7E7E824",
+    "cardBorder": "#F2B5442E",
+    "link": "#9B97CE",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#0E0B10",
+    "cardStrong": "#201C22",
+    "borderStrong": "#E7E7E84D",
+    "cardBorderStrong": "#F2B5444D"
+  },
+  "syntax": {
+    "comment": "#959396",
+    "punctuation": "#B2B1B3",
+    "property": "#9B97CE",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#F2B544",
+    "constant": "#EA8479",
+    "number": "#EA8479",
+    "string": "#EC5A4A",
+    "attrName": "#EB7D72",
+    "builtin": "#AAA7D3",
+    "operator": "#BCBCBE",
+    "variable": "#E7E7E8",
+    "attrValue": "#EC5A4A",
+    "keyword": "#F2B544",
+    "function": "#9B97CE",
+    "className": "#B6B3D7",
+    "regex": "#EFC475"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/chongqing-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chongqing-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

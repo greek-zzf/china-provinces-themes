@@ -1,0 +1,57 @@
+{
+  "id": "guizhou-dark",
+  "label": "贵州 · 苗岭蜡染（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#10131A",
+    "foreground": "#E7E7E8",
+    "primary": "#6E96E2",
+    "primaryForeground": "#10131A",
+    "codeForeground": "#E8705F",
+    "sidebar": "#0D0F15D9",
+    "card": "#1B1E24DE",
+    "homeGlow": "#6E96E21F",
+    "border": "#E7E7E824",
+    "cardBorder": "#6E96E22E",
+    "link": "#E8705F",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#0D0F15",
+    "cardStrong": "#1E2128",
+    "borderStrong": "#E7E7E84D",
+    "cardBorderStrong": "#6E96E24D"
+  },
+  "syntax": {
+    "comment": "#999A9D",
+    "punctuation": "#B1B2B4",
+    "property": "#E8705F",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#6E96E2",
+    "constant": "#96CDDD",
+    "number": "#96CDDD",
+    "string": "#73C2D9",
+    "attrName": "#90CBDD",
+    "builtin": "#E8887A",
+    "operator": "#BCBDBF",
+    "variable": "#E7E7E8",
+    "attrValue": "#73C2D9",
+    "keyword": "#6E96E2",
+    "function": "#E8705F",
+    "className": "#E89A8F",
+    "regex": "#92AEE4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/guizhou-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/guizhou-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "gansu-light",
+  "label": "甘肃 · 敦煌飞天（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F3E9D8",
+    "foreground": "#252729",
+    "primary": "#1F6B78",
+    "primaryForeground": "#F3E9D8",
+    "codeForeground": "#7A5E25",
+    "sidebar": "#E8E3D3D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#1F6B781F",
+    "border": "#25272924",
+    "cardBorder": "#1F6B782E",
+    "link": "#7A5E25",
+    "success": "#1D7248",
+    "warning": "#8A5801",
+    "error": "#B3261E",
+    "sidebarStrong": "#E8E3D3",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#2527294D",
+    "cardBorderStrong": "#1F6B784D"
+  },
+  "syntax": {
+    "comment": "#525250",
+    "punctuation": "#585855",
+    "property": "#7A5E25",
+    "deleted": "#B3261E",
+    "inserted": "#1D7248",
+    "tag": "#1F6B78",
+    "constant": "#774128",
+    "number": "#774128",
+    "string": "#9A4C27",
+    "attrName": "#7D4328",
+    "builtin": "#695326",
+    "operator": "#4E4E4C",
+    "variable": "#252729",
+    "attrValue": "#9A4C27",
+    "keyword": "#1F6B78",
+    "function": "#7A5E25",
+    "className": "#5C4B26",
+    "regex": "#215760"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gansu-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/gansu-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

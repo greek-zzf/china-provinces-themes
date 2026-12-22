@@ -1,0 +1,57 @@
+{
+  "id": "shandong-light",
+  "label": "山东 · 泰山观日（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F2F6F7",
+    "foreground": "#25292C",
+    "primary": "#5B4A99",
+    "primaryForeground": "#F2F6F7",
+    "codeForeground": "#007258",
+    "sidebar": "#EFEEECD9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#5B4A991F",
+    "border": "#25292C24",
+    "cardBorder": "#5B4A992E",
+    "link": "#007258",
+    "success": "#1E7A4C",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#EFEEEC",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25292C4D",
+    "cardBorderStrong": "#5B4A994D"
+  },
+  "syntax": {
+    "comment": "#525659",
+    "punctuation": "#585C5F",
+    "property": "#007258",
+    "deleted": "#B3261E",
+    "inserted": "#1E7A4C",
+    "tag": "#5B4A99",
+    "constant": "#82441F",
+    "number": "#82441F",
+    "string": "#AA4F1A",
+    "attrName": "#89461E",
+    "builtin": "#07634F",
+    "operator": "#4E5255",
+    "variable": "#25292C",
+    "attrValue": "#AA4F1A",
+    "keyword": "#5B4A99",
+    "function": "#007258",
+    "className": "#0D5849",
+    "regex": "#4B4078"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/shandong-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/shandong-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

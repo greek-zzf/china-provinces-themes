@@ -1,0 +1,57 @@
+{
+  "id": "beijing-light",
+  "label": "北京 · 紫禁初雪（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F6F0E4",
+    "foreground": "#25282B",
+    "primary": "#856212",
+    "primaryForeground": "#F6F0E4",
+    "codeForeground": "#007460",
+    "sidebar": "#F2E7DBD9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#8562121F",
+    "border": "#25282B24",
+    "cardBorder": "#8562122E",
+    "link": "#007460",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#F2E7DB",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25282B4D",
+    "cardBorderStrong": "#8562124D"
+  },
+  "syntax": {
+    "comment": "#535454",
+    "punctuation": "#595A59",
+    "property": "#007460",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#856212",
+    "constant": "#86322A",
+    "number": "#86322A",
+    "string": "#B0362A",
+    "attrName": "#8D322A",
+    "builtin": "#076555",
+    "operator": "#4F5050",
+    "variable": "#25282B",
+    "attrValue": "#B0362A",
+    "keyword": "#856212",
+    "function": "#007460",
+    "className": "#0D594D",
+    "regex": "#68511A"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/beijing-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/beijing-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

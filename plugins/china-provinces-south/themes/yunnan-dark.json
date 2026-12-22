@@ -1,0 +1,57 @@
+{
+  "id": "yunnan-dark",
+  "label": "云南 · 彩云洱海（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0D1526",
+    "foreground": "#E7E8E9",
+    "primary": "#5AADF2",
+    "primaryForeground": "#0D1526",
+    "codeForeground": "#E065A5",
+    "sidebar": "#0A111ED9",
+    "card": "#182030DE",
+    "homeGlow": "#5AADF21F",
+    "border": "#E7E8E924",
+    "cardBorder": "#5AADF22E",
+    "link": "#E065A5",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#0A111E",
+    "cardStrong": "#1C2333",
+    "borderStrong": "#E7E8E94D",
+    "cardBorderStrong": "#5AADF24D"
+  },
+  "syntax": {
+    "comment": "#989CA2",
+    "punctuation": "#B0B3B8",
+    "property": "#E065A5",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#5AADF2",
+    "constant": "#EFD175",
+    "number": "#EFD175",
+    "string": "#F2C744",
+    "attrName": "#EFCF6D",
+    "builtin": "#E17FB3",
+    "operator": "#BBBEC2",
+    "variable": "#E7E8E9",
+    "attrValue": "#F2C744",
+    "keyword": "#5AADF2",
+    "function": "#E065A5",
+    "className": "#E293BD",
+    "regex": "#84BFEF"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/yunnan-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/yunnan-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

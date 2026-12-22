@@ -1,0 +1,57 @@
+{
+  "id": "xizang-light",
+  "label": "西藏 · 雪域经幡（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F1F5FA",
+    "foreground": "#25292D",
+    "primary": "#1C64A6",
+    "primaryForeground": "#F1F5FA",
+    "codeForeground": "#B0342D",
+    "sidebar": "#E6EEF6D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#1C64A61F",
+    "border": "#25292D24",
+    "cardBorder": "#1C64A62E",
+    "link": "#B0342D",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#E6EEF6",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25292D4D",
+    "cardBorderStrong": "#1C64A64D"
+  },
+  "syntax": {
+    "comment": "#52565A",
+    "punctuation": "#585C60",
+    "property": "#B0342D",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#1C64A6",
+    "constant": "#6C5119",
+    "number": "#6C5119",
+    "string": "#8A6210",
+    "attrName": "#715417",
+    "builtin": "#94322D",
+    "operator": "#4E5256",
+    "variable": "#25292D",
+    "attrValue": "#8A6210",
+    "keyword": "#1C64A6",
+    "function": "#B0342D",
+    "className": "#7F302D",
+    "regex": "#1F5282"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/xizang-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/xizang-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

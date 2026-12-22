@@ -1,0 +1,57 @@
+{
+  "id": "shanghai-light",
+  "label": "上海 · 外滩梧桐（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F5F1E8",
+    "foreground": "#25282B",
+    "primary": "#A83377",
+    "primaryForeground": "#F5F1E8",
+    "codeForeground": "#2F5DB0",
+    "sidebar": "#F1E8E2D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#A833771F",
+    "border": "#25282B24",
+    "cardBorder": "#A833772E",
+    "link": "#2F5DB0",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#F1E8E2",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25282B4D",
+    "cardBorderStrong": "#A833774D"
+  },
+  "syntax": {
+    "comment": "#535455",
+    "punctuation": "#595A5A",
+    "property": "#2F5DB0",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#A83377",
+    "constant": "#655122",
+    "number": "#655122",
+    "string": "#80621E",
+    "attrName": "#695421",
+    "builtin": "#2D5295",
+    "operator": "#4F5051",
+    "variable": "#25282B",
+    "attrValue": "#80621E",
+    "keyword": "#A83377",
+    "function": "#2F5DB0",
+    "className": "#2C4A81",
+    "regex": "#813060"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/shanghai-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/shanghai-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

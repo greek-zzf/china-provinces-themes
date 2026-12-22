@@ -1,0 +1,57 @@
+{
+  "id": "hongkong-light",
+  "label": "香港 · 维港霓虹（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F4F2EE",
+    "foreground": "#25282C",
+    "primary": "#0F7269",
+    "primaryForeground": "#F4F2EE",
+    "codeForeground": "#80630B",
+    "sidebar": "#F1E8E5D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#0F72691F",
+    "border": "#25282C24",
+    "cardBorder": "#0F72692E",
+    "link": "#80630B",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#F1E8E5",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25282C4D",
+    "cardBorderStrong": "#0F72694D"
+  },
+  "syntax": {
+    "comment": "#525556",
+    "punctuation": "#595A5C",
+    "property": "#80630B",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#0F7269",
+    "constant": "#8C2739",
+    "number": "#8C2739",
+    "string": "#B8263F",
+    "attrName": "#93263A",
+    "builtin": "#6E5712",
+    "operator": "#4E5053",
+    "variable": "#25282C",
+    "attrValue": "#B8263F",
+    "keyword": "#0F7269",
+    "function": "#80630B",
+    "className": "#604E17",
+    "regex": "#165C57"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hongkong-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hongkong-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

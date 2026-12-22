@@ -1,0 +1,57 @@
+{
+  "id": "gansu-dark",
+  "label": "甘肃 · 敦煌飞天（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#18120E",
+    "foreground": "#E8E7E7",
+    "primary": "#58AFBD",
+    "primaryForeground": "#18120E",
+    "codeForeground": "#DBB878",
+    "sidebar": "#130E0BD9",
+    "card": "#221D19DE",
+    "homeGlow": "#58AFBD1F",
+    "border": "#E8E7E724",
+    "cardBorder": "#58AFBD2E",
+    "link": "#DBB878",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#130E0B",
+    "cardStrong": "#26201C",
+    "borderStrong": "#E8E7E74D",
+    "cardBorderStrong": "#58AFBD4D"
+  },
+  "syntax": {
+    "comment": "#989593",
+    "punctuation": "#B4B2B1",
+    "property": "#DBB878",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#58AFBD",
+    "constant": "#DEA083",
+    "number": "#DEA083",
+    "string": "#DA8258",
+    "attrName": "#DE9B7C",
+    "builtin": "#DEC18E",
+    "operator": "#BEBCBC",
+    "variable": "#E8E7E7",
+    "attrValue": "#DA8258",
+    "keyword": "#58AFBD",
+    "function": "#DBB878",
+    "className": "#E0C89F",
+    "regex": "#83C0CA"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/gansu-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/gansu-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "zhejiang-light",
+  "label": "浙江 · 西湖烟雨（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F1F4EE",
+    "foreground": "#25292C",
+    "primary": "#39764A",
+    "primaryForeground": "#F1F4EE",
+    "codeForeground": "#006D93",
+    "sidebar": "#E8EEE6D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#39764A1F",
+    "border": "#25292C24",
+    "cardBorder": "#39764A2E",
+    "link": "#006D93",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#E8EEE6",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25292C4D",
+    "cardBorderStrong": "#39764A4D"
+  },
+  "syntax": {
+    "comment": "#525556",
+    "punctuation": "#585C5C",
+    "property": "#006D93",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#39764A",
+    "constant": "#863C55",
+    "number": "#863C55",
+    "string": "#B04466",
+    "attrName": "#8D3D58",
+    "builtin": "#075F7E",
+    "operator": "#4E5253",
+    "variable": "#25292C",
+    "attrValue": "#B04466",
+    "keyword": "#39764A",
+    "function": "#006D93",
+    "className": "#0D556F",
+    "regex": "#335F41"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/zhejiang-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/zhejiang-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

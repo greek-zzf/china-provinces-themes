@@ -1,0 +1,57 @@
+{
+  "id": "neimenggu-light",
+  "label": "内蒙古 · 草原星河（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F1F5EC",
+    "foreground": "#25292B",
+    "primary": "#2F6AA6",
+    "primaryForeground": "#F1F5EC",
+    "codeForeground": "#684D86",
+    "sidebar": "#E7EEE8D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#2F6AA61F",
+    "border": "#25292B24",
+    "cardBorder": "#2F6AA62E",
+    "link": "#684D86",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#E7EEE8",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25292B4D",
+    "cardBorderStrong": "#2F6AA64D"
+  },
+  "syntax": {
+    "comment": "#525656",
+    "punctuation": "#585C5B",
+    "property": "#684D86",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#2F6AA6",
+    "constant": "#365F26",
+    "number": "#365F26",
+    "string": "#3D7624",
+    "attrName": "#376326",
+    "builtin": "#5B4674",
+    "operator": "#4E5252",
+    "variable": "#25292B",
+    "attrValue": "#3D7624",
+    "keyword": "#2F6AA6",
+    "function": "#684D86",
+    "className": "#514066",
+    "regex": "#2C5681"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/neimenggu-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/neimenggu-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

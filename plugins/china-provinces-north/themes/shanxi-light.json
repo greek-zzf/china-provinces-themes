@@ -1,0 +1,57 @@
+{
+  "id": "shanxi-light",
+  "label": "山西 · 平遥琉璃（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F5EEDF",
+    "foreground": "#25282A",
+    "primary": "#82601A",
+    "primaryForeground": "#F5EEDF",
+    "codeForeground": "#994E37",
+    "sidebar": "#F0E7D5D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#82601A1F",
+    "border": "#25282A24",
+    "cardBorder": "#82601A2E",
+    "link": "#994E37",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#F0E7D5",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25282A4D",
+    "cardBorderStrong": "#82601A4D"
+  },
+  "syntax": {
+    "comment": "#535452",
+    "punctuation": "#595A57",
+    "property": "#994E37",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#82601A",
+    "constant": "#0B5B63",
+    "number": "#0B5B63",
+    "string": "#00717B",
+    "attrName": "#095F67",
+    "builtin": "#824634",
+    "operator": "#4F504E",
+    "variable": "#25282A",
+    "attrValue": "#00717B",
+    "keyword": "#82601A",
+    "function": "#994E37",
+    "className": "#704132",
+    "regex": "#664F1F"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/shanxi-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/shanxi-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

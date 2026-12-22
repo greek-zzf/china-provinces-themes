@@ -1,0 +1,57 @@
+{
+  "id": "fujian-dark",
+  "label": "福建 · 土楼茶香（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#16120E",
+    "foreground": "#E8E7E7",
+    "primary": "#DD955A",
+    "primaryForeground": "#16120E",
+    "codeForeground": "#85BC85",
+    "sidebar": "#120E0BD9",
+    "card": "#201D19DE",
+    "homeGlow": "#DD955A1F",
+    "border": "#E8E7E724",
+    "cardBorder": "#DD955A2E",
+    "link": "#85BC85",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#120E0B",
+    "cardStrong": "#24201C",
+    "borderStrong": "#E8E7E74D",
+    "cardBorderStrong": "#DD955A4D"
+  },
+  "syntax": {
+    "comment": "#979593",
+    "punctuation": "#B4B2B1",
+    "property": "#85BC85",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#DD955A",
+    "constant": "#EC9590",
+    "number": "#EC9590",
+    "string": "#EE726B",
+    "attrName": "#EC8F8A",
+    "builtin": "#99C599",
+    "operator": "#BEBCBC",
+    "variable": "#E8E7E7",
+    "attrValue": "#EE726B",
+    "keyword": "#DD955A",
+    "function": "#85BC85",
+    "className": "#A8CBA7",
+    "regex": "#E0AE84"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/fujian-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/fujian-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

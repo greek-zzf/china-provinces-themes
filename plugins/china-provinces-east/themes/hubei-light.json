@@ -1,0 +1,57 @@
+{
+  "id": "hubei-light",
+  "label": "湖北 · 荆楚漆韵（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F4EDE4",
+    "foreground": "#25282B",
+    "primary": "#7E5F1A",
+    "primaryForeground": "#F4EDE4",
+    "codeForeground": "#006D99",
+    "sidebar": "#F1E4DAD9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#7E5F1A1F",
+    "border": "#25282B24",
+    "cardBorder": "#7E5F1A2E",
+    "link": "#006D99",
+    "success": "#1D7248",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#F1E4DA",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25282B4D",
+    "cardBorderStrong": "#7E5F1A4D"
+  },
+  "syntax": {
+    "comment": "#525454",
+    "punctuation": "#595959",
+    "property": "#006D99",
+    "deleted": "#B3261E",
+    "inserted": "#1D7248",
+    "tag": "#7E5F1A",
+    "constant": "#863023",
+    "number": "#863023",
+    "string": "#B0341F",
+    "attrName": "#8D3122",
+    "builtin": "#075F83",
+    "operator": "#4E4F50",
+    "variable": "#25282B",
+    "attrValue": "#B0341F",
+    "keyword": "#7E5F1A",
+    "function": "#006D99",
+    "className": "#0D5572",
+    "regex": "#634E1F"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hubei-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hubei-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

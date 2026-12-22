@@ -1,0 +1,57 @@
+{
+  "id": "fujian-light",
+  "label": "福建 · 土楼茶香（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F5EDE1",
+    "foreground": "#25282A",
+    "primary": "#346E34",
+    "primaryForeground": "#F5EDE1",
+    "codeForeground": "#AE3E3C",
+    "sidebar": "#F0E6D7D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#346E341F",
+    "border": "#25282A24",
+    "cardBorder": "#346E342E",
+    "link": "#AE3E3C",
+    "success": "#1D7248",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#F0E6D7",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25282A4D",
+    "cardBorderStrong": "#346E344D"
+  },
+  "syntax": {
+    "comment": "#535452",
+    "punctuation": "#595958",
+    "property": "#AE3E3C",
+    "deleted": "#B3261E",
+    "inserted": "#1D7248",
+    "tag": "#346E34",
+    "constant": "#734923",
+    "number": "#734923",
+    "string": "#945720",
+    "attrName": "#784B22",
+    "builtin": "#933A38",
+    "operator": "#4F4F4F",
+    "variable": "#25282A",
+    "attrValue": "#945720",
+    "keyword": "#346E34",
+    "function": "#AE3E3C",
+    "className": "#7E3636",
+    "regex": "#305931"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/fujian-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/fujian-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

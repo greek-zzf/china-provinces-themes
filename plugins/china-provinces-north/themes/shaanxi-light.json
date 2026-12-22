@@ -1,0 +1,57 @@
+{
+  "id": "shaanxi-light",
+  "label": "陕西 · 长安灯火（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F5EEE3",
+    "foreground": "#25282A",
+    "primary": "#815F1A",
+    "primaryForeground": "#F5EEE3",
+    "codeForeground": "#4F6933",
+    "sidebar": "#EFE7D9D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#815F1A1F",
+    "border": "#25282A24",
+    "cardBorder": "#815F1A2E",
+    "link": "#4F6933",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#EFE7D9",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25282A4D",
+    "cardBorderStrong": "#815F1A4D"
+  },
+  "syntax": {
+    "comment": "#535453",
+    "punctuation": "#595A58",
+    "property": "#4F6933",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#815F1A",
+    "constant": "#863528",
+    "number": "#863528",
+    "string": "#B03A27",
+    "attrName": "#8D3628",
+    "builtin": "#475C31",
+    "operator": "#4F504F",
+    "variable": "#25282A",
+    "attrValue": "#B03A27",
+    "keyword": "#815F1A",
+    "function": "#4F6933",
+    "className": "#405230",
+    "regex": "#654E1F"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/shaanxi-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/shaanxi-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

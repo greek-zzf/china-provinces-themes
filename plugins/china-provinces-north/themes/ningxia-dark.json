@@ -1,0 +1,57 @@
+{
+  "id": "ningxia-dark",
+  "label": "宁夏 · 大漠黄河（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#17130E",
+    "foreground": "#E8E7E7",
+    "primary": "#E3BA70",
+    "primaryForeground": "#17130E",
+    "codeForeground": "#66A7D8",
+    "sidebar": "#120F0BD9",
+    "card": "#211E19DE",
+    "homeGlow": "#E3BA701F",
+    "border": "#E8E7E724",
+    "cardBorder": "#E3BA702E",
+    "link": "#66A7D8",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#120F0B",
+    "cardStrong": "#25211C",
+    "borderStrong": "#E8E7E74D",
+    "cardBorderStrong": "#E3BA704D"
+  },
+  "syntax": {
+    "comment": "#9D9A99",
+    "punctuation": "#B4B2B1",
+    "property": "#66A7D8",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#E3BA70",
+    "constant": "#EB887A",
+    "number": "#EB887A",
+    "string": "#EC604C",
+    "attrName": "#EB8273",
+    "builtin": "#80B4DB",
+    "operator": "#BEBDBC",
+    "variable": "#E8E7E7",
+    "attrValue": "#EC604C",
+    "keyword": "#E3BA70",
+    "function": "#66A7D8",
+    "className": "#94BDDD",
+    "regex": "#E4C894"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/ningxia-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/ningxia-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

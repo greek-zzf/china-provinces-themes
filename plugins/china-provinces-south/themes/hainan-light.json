@@ -1,0 +1,57 @@
+{
+  "id": "hainan-light",
+  "label": "海南 · 椰风海韵（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F0F8F7",
+    "foreground": "#25292C",
+    "primary": "#157671",
+    "primaryForeground": "#F0F8F7",
+    "codeForeground": "#3B7622",
+    "sidebar": "#EDEFEDD9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#1576711F",
+    "border": "#25292C24",
+    "cardBorder": "#1576712E",
+    "link": "#3B7622",
+    "success": "#1E7A4C",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#EDEFED",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25292C4D",
+    "cardBorderStrong": "#1576714D"
+  },
+  "syntax": {
+    "comment": "#515659",
+    "punctuation": "#585D5F",
+    "property": "#3B7622",
+    "deleted": "#B3261E",
+    "inserted": "#1E7A4C",
+    "tag": "#157671",
+    "constant": "#8A3D2B",
+    "number": "#8A3D2B",
+    "string": "#B5462A",
+    "attrName": "#913F2A",
+    "builtin": "#376724",
+    "operator": "#4E5255",
+    "variable": "#25292C",
+    "attrValue": "#B5462A",
+    "keyword": "#157671",
+    "function": "#3B7622",
+    "className": "#335B26",
+    "regex": "#1A5F5C"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hainan-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hainan-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

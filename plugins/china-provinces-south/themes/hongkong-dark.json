@@ -1,0 +1,57 @@
+{
+  "id": "hongkong-dark",
+  "label": "香港 · 维港霓虹（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B0D16",
+    "foreground": "#E7E7E8",
+    "primary": "#45E2D2",
+    "primaryForeground": "#0B0D16",
+    "codeForeground": "#FFD65E",
+    "sidebar": "#090A12D9",
+    "card": "#161820DE",
+    "homeGlow": "#45E2D21F",
+    "border": "#E7E7E824",
+    "cardBorder": "#45E2D22E",
+    "link": "#FFD65E",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#090A12",
+    "cardStrong": "#1A1C24",
+    "borderStrong": "#E7E7E84D",
+    "cardBorderStrong": "#45E2D24D"
+  },
+  "syntax": {
+    "comment": "#929397",
+    "punctuation": "#B0B0B4",
+    "property": "#FFD65E",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#45E2D2",
+    "constant": "#F88498",
+    "number": "#F88498",
+    "string": "#FF5A76",
+    "attrName": "#F97D92",
+    "builtin": "#FAD97A",
+    "operator": "#BBBBBE",
+    "variable": "#E7E7E8",
+    "attrValue": "#FF5A76",
+    "keyword": "#45E2D2",
+    "function": "#FFD65E",
+    "className": "#F7DC8E",
+    "regex": "#76E4D9"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hongkong-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hongkong-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

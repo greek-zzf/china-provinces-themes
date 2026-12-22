@@ -1,0 +1,57 @@
+{
+  "id": "tianjin-dark",
+  "label": "天津 · 海河夜航（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0F1A24",
+    "foreground": "#E7E8E9",
+    "primary": "#5EC8E6",
+    "primaryForeground": "#0F1A24",
+    "codeForeground": "#E6C27A",
+    "sidebar": "#0C151DD9",
+    "card": "#1A242EDE",
+    "homeGlow": "#5EC8E61F",
+    "border": "#E7E8E924",
+    "cardBorder": "#5EC8E62E",
+    "link": "#E6C27A",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#0C151D",
+    "cardStrong": "#1D2831",
+    "borderStrong": "#E7E8E94D",
+    "cardBorderStrong": "#5EC8E64D"
+  },
+  "syntax": {
+    "comment": "#999DA1",
+    "punctuation": "#B1B4B8",
+    "property": "#E6C27A",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#5EC8E6",
+    "constant": "#DDA188",
+    "number": "#DDA188",
+    "string": "#D9825E",
+    "attrName": "#DC9C81",
+    "builtin": "#E6CA90",
+    "operator": "#BCBFC2",
+    "variable": "#E7E8E9",
+    "attrValue": "#D9825E",
+    "keyword": "#5EC8E6",
+    "function": "#E6C27A",
+    "className": "#E6CFA1",
+    "regex": "#87D2E7"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/tianjin-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/tianjin-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

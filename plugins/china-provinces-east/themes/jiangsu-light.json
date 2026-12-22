@@ -1,0 +1,57 @@
+{
+  "id": "jiangsu-light",
+  "label": "江苏 · 园林听雨（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F4F1EA",
+    "foreground": "#25282B",
+    "primary": "#3C763B",
+    "primaryForeground": "#F4F1EA",
+    "codeForeground": "#005F92",
+    "sidebar": "#EBEBE1D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#3C763B1F",
+    "border": "#25282B24",
+    "cardBorder": "#3C763B2E",
+    "link": "#005F92",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#EBEBE1",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25282B4D",
+    "cardBorderStrong": "#3C763B4D"
+  },
+  "syntax": {
+    "comment": "#525455",
+    "punctuation": "#595A5B",
+    "property": "#005F92",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#3C763B",
+    "constant": "#7D431F",
+    "number": "#7D431F",
+    "string": "#A34E1A",
+    "attrName": "#84441E",
+    "builtin": "#07547D",
+    "operator": "#4E5051",
+    "variable": "#25282B",
+    "attrValue": "#A34E1A",
+    "keyword": "#3C763B",
+    "function": "#005F92",
+    "className": "#0D4C6E",
+    "regex": "#355F36"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/jiangsu-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/jiangsu-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "beijing-dark",
+  "label": "北京 · 紫禁初雪（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1A1416",
+    "foreground": "#E8E8E8",
+    "primary": "#E9B949",
+    "primaryForeground": "#1A1416",
+    "codeForeground": "#45B29E",
+    "sidebar": "#151012D9",
+    "card": "#241F20DE",
+    "homeGlow": "#E9B9491F",
+    "border": "#E8E8E824",
+    "cardBorder": "#E9B9492E",
+    "link": "#45B29E",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#151012",
+    "cardStrong": "#282224",
+    "borderStrong": "#E8E8E84D",
+    "cardBorderStrong": "#E9B9494D"
+  },
+  "syntax": {
+    "comment": "#9D9B9C",
+    "punctuation": "#B4B3B4",
+    "property": "#45B29E",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#E9B949",
+    "constant": "#E7887E",
+    "number": "#E7887E",
+    "string": "#E65F51",
+    "attrName": "#E68177",
+    "builtin": "#66BDAD",
+    "operator": "#BFBEBE",
+    "variable": "#E8E8E8",
+    "attrValue": "#E65F51",
+    "keyword": "#E9B949",
+    "function": "#45B29E",
+    "className": "#7EC5B8",
+    "regex": "#E9C779"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/beijing-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/beijing-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

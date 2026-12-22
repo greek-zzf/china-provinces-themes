@@ -1,0 +1,57 @@
+{
+  "id": "guangdong-dark",
+  "label": "广东 · 木棉骑楼（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#160F10",
+    "foreground": "#E8E7E7",
+    "primary": "#F2C14E",
+    "primaryForeground": "#160F10",
+    "codeForeground": "#B98CFF",
+    "sidebar": "#120C0DD9",
+    "card": "#201A1BDE",
+    "homeGlow": "#F2C14E1F",
+    "border": "#E8E7E724",
+    "cardBorder": "#F2C14E2E",
+    "link": "#B98CFF",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#120C0D",
+    "cardStrong": "#241D1E",
+    "borderStrong": "#E8E7E74D",
+    "cardBorderStrong": "#F2C14E4D"
+  },
+  "syntax": {
+    "comment": "#979394",
+    "punctuation": "#B4B1B1",
+    "property": "#B98CFF",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#F2C14E",
+    "constant": "#EF8C7B",
+    "number": "#EF8C7B",
+    "string": "#F2654D",
+    "attrName": "#F08674",
+    "builtin": "#C29EFA",
+    "operator": "#BEBCBC",
+    "variable": "#E8E7E7",
+    "attrValue": "#F2654D",
+    "keyword": "#F2C14E",
+    "function": "#B98CFF",
+    "className": "#C9ACF7",
+    "regex": "#EFCC7C"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/guangdong-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/guangdong-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

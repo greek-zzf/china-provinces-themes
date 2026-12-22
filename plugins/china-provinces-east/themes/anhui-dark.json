@@ -1,0 +1,57 @@
+{
+  "id": "anhui-dark",
+  "label": "安徽 · 徽州水墨（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#141414",
+    "foreground": "#E8E8E8",
+    "primary": "#6FB08B",
+    "primaryForeground": "#141414",
+    "codeForeground": "#74BFED",
+    "sidebar": "#101010D9",
+    "card": "#1F1F1FDE",
+    "homeGlow": "#6FB08B1F",
+    "border": "#E8E8E824",
+    "cardBorder": "#6FB08B2E",
+    "link": "#74BFED",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#101010",
+    "cardStrong": "#222222",
+    "borderStrong": "#E8E8E84D",
+    "cardBorderStrong": "#6FB08B4D"
+  },
+  "syntax": {
+    "comment": "#9B9B9B",
+    "punctuation": "#B3B3B3",
+    "property": "#74BFED",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#6FB08B",
+    "constant": "#E28E86",
+    "number": "#E28E86",
+    "string": "#E0675C",
+    "attrName": "#E2877F",
+    "builtin": "#8BC7EC",
+    "operator": "#BEBEBE",
+    "variable": "#E8E8E8",
+    "attrValue": "#E0675C",
+    "keyword": "#6FB08B",
+    "function": "#74BFED",
+    "className": "#9DCDEB",
+    "regex": "#93C1A7"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/anhui-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/anhui-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

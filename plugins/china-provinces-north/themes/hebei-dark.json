@@ -1,0 +1,57 @@
+{
+  "id": "hebei-dark",
+  "label": "河北 · 长城烽火（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#17150F",
+    "foreground": "#E8E8E7",
+    "primary": "#EE8F45",
+    "primaryForeground": "#17150F",
+    "codeForeground": "#E0686D",
+    "sidebar": "#12110CD9",
+    "card": "#21201ADE",
+    "homeGlow": "#EE8F451F",
+    "border": "#E8E8E724",
+    "cardBorder": "#EE8F452E",
+    "link": "#E0686D",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#12110C",
+    "cardStrong": "#25231D",
+    "borderStrong": "#E8E8E74D",
+    "cardBorderStrong": "#EE8F454D"
+  },
+  "syntax": {
+    "comment": "#9D9C99",
+    "punctuation": "#B4B3B1",
+    "property": "#E0686D",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#EE8F45",
+    "constant": "#CCBF9E",
+    "number": "#CCBF9E",
+    "string": "#C0AD7F",
+    "attrName": "#CABC99",
+    "builtin": "#E28285",
+    "operator": "#BEBEBC",
+    "variable": "#E8E8E7",
+    "attrValue": "#C0AD7F",
+    "keyword": "#EE8F45",
+    "function": "#E0686D",
+    "className": "#E39598",
+    "regex": "#ECAA76"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hebei-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hebei-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

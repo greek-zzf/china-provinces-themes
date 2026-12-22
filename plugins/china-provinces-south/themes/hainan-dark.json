@@ -1,0 +1,57 @@
+{
+  "id": "hainan-dark",
+  "label": "海南 · 椰风海韵（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B1820",
+    "foreground": "#E7E8E9",
+    "primary": "#45D3CC",
+    "primaryForeground": "#0B1820",
+    "codeForeground": "#93CF73",
+    "sidebar": "#09131AD9",
+    "card": "#16222ADE",
+    "homeGlow": "#45D3CC1F",
+    "border": "#E7E8E924",
+    "cardBorder": "#45D3CC2E",
+    "link": "#93CF73",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#09131A",
+    "cardStrong": "#1A262D",
+    "borderStrong": "#E7E8E94D",
+    "cardBorderStrong": "#45D3CC4D"
+  },
+  "syntax": {
+    "comment": "#979DA1",
+    "punctuation": "#B0B4B7",
+    "property": "#93CF73",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#45D3CC",
+    "constant": "#F8A991",
+    "number": "#F8A991",
+    "string": "#FF8E6B",
+    "attrName": "#F9A48A",
+    "builtin": "#A4D48B",
+    "operator": "#BBBEC1",
+    "variable": "#E7E8E9",
+    "attrValue": "#FF8E6B",
+    "keyword": "#45D3CC",
+    "function": "#93CF73",
+    "className": "#B0D89C",
+    "regex": "#76D9D5"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hainan-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hainan-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

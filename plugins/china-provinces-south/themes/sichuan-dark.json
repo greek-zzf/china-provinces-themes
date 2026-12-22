@@ -1,0 +1,57 @@
+{
+  "id": "sichuan-dark",
+  "label": "四川 · 熊猫竹海（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0F1611",
+    "foreground": "#E7E8E7",
+    "primary": "#72CE7E",
+    "primaryForeground": "#0F1611",
+    "codeForeground": "#E06460",
+    "sidebar": "#0C120ED9",
+    "card": "#1A201CDE",
+    "homeGlow": "#72CE7E1F",
+    "border": "#E7E8E724",
+    "cardBorder": "#72CE7E2E",
+    "link": "#E06460",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#0C120E",
+    "cardStrong": "#1D241F",
+    "borderStrong": "#E7E8E74D",
+    "cardBorderStrong": "#72CE7E4D"
+  },
+  "syntax": {
+    "comment": "#999C99",
+    "punctuation": "#B1B4B2",
+    "property": "#E06460",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#72CE7E",
+    "constant": "#76CBDF",
+    "number": "#76CBDF",
+    "string": "#45BEDB",
+    "attrName": "#6EC8DE",
+    "builtin": "#E17E7B",
+    "operator": "#BCBEBC",
+    "variable": "#E7E8E7",
+    "attrValue": "#45BEDB",
+    "keyword": "#72CE7E",
+    "function": "#E06460",
+    "className": "#E2928F",
+    "regex": "#95D69E"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/sichuan-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/sichuan-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

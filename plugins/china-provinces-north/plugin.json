@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "china-provinces-north",
+  "displayName": "China Provinces · North 中国省份·北方",
+  "description": "26 light and dark themes for 13 regions of northern China, with illustrated wallpapers of local landmarks for both Home and Chat views.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Felix"
+  },
+  "homepage": "https://github.com/greek-zzf/china-provinces-themes#readme",
+  "repository": "https://github.com/greek-zzf/china-provinces-themes",
+  "license": "CC-BY-NC-4.0",
+  "logo": "logo.png",
+  "keywords": [
+    "theme",
+    "wallpaper",
+    "china",
+    "light",
+    "dark"
+  ]
+}

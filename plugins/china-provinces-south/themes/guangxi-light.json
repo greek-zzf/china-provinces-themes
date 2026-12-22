@@ -1,0 +1,57 @@
+{
+  "id": "guangxi-light",
+  "label": "广西 · 漓江渔火（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#EFF5F2",
+    "foreground": "#24292C",
+    "primary": "#1A7668",
+    "primaryForeground": "#EFF5F2",
+    "codeForeground": "#54682B",
+    "sidebar": "#E4EFEBD9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#1A76681F",
+    "border": "#24292C24",
+    "cardBorder": "#1A76682E",
+    "link": "#54682B",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#E4EFEB",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#24292C4D",
+    "cardBorderStrong": "#1A76684D"
+  },
+  "syntax": {
+    "comment": "#515658",
+    "punctuation": "#575C5E",
+    "property": "#54682B",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#1A7668",
+    "constant": "#744A1A",
+    "number": "#744A1A",
+    "string": "#975812",
+    "attrName": "#7A4C18",
+    "builtin": "#4A5B2B",
+    "operator": "#4D5254",
+    "variable": "#24292C",
+    "attrValue": "#975812",
+    "keyword": "#1A7668",
+    "function": "#54682B",
+    "className": "#43522B",
+    "regex": "#1D5F56"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/guangxi-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/guangxi-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

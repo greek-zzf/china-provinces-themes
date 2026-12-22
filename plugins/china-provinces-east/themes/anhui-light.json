@@ -1,0 +1,57 @@
+{
+  "id": "anhui-light",
+  "label": "安徽 · 徽州水墨（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F5F1E6",
+    "foreground": "#25282B",
+    "primary": "#2F6B4A",
+    "primaryForeground": "#F5F1E6",
+    "codeForeground": "#005F92",
+    "sidebar": "#EBEADED9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#2F6B4A1F",
+    "border": "#25282B24",
+    "cardBorder": "#2F6B4A2E",
+    "link": "#005F92",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#EBEADE",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25282B4D",
+    "cardBorderStrong": "#2F6B4A4D"
+  },
+  "syntax": {
+    "comment": "#535454",
+    "punctuation": "#595A5A",
+    "property": "#005F92",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#2F6B4A",
+    "constant": "#86352E",
+    "number": "#86352E",
+    "string": "#B03A2F",
+    "attrName": "#8D362E",
+    "builtin": "#07547D",
+    "operator": "#4F5050",
+    "variable": "#25282B",
+    "attrValue": "#B03A2F",
+    "keyword": "#2F6B4A",
+    "function": "#005F92",
+    "className": "#0D4C6E",
+    "regex": "#2C5741"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/anhui-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/anhui-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

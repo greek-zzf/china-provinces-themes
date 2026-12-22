@@ -1,0 +1,57 @@
+{
+  "id": "jilin-light",
+  "label": "吉林 · 雾凇天池（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F2F6F9",
+    "foreground": "#25292D",
+    "primary": "#2D6F93",
+    "primaryForeground": "#F2F6F9",
+    "codeForeground": "#4A477A",
+    "sidebar": "#E8EFF4D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#2D6F931F",
+    "border": "#25292D24",
+    "cardBorder": "#2D6F932E",
+    "link": "#4A477A",
+    "success": "#1E7A4C",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#E8EFF4",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25292D4D",
+    "cardBorderStrong": "#2D6F934D"
+  },
+  "syntax": {
+    "comment": "#52565A",
+    "punctuation": "#585C60",
+    "property": "#4A477A",
+    "deleted": "#B3261E",
+    "inserted": "#1E7A4C",
+    "tag": "#2D6F93",
+    "constant": "#1D5F5A",
+    "number": "#1D5F5A",
+    "string": "#1A766D",
+    "attrName": "#1D635D",
+    "builtin": "#43416B",
+    "operator": "#4E5256",
+    "variable": "#25292D",
+    "attrValue": "#1A766D",
+    "keyword": "#2D6F93",
+    "function": "#4A477A",
+    "className": "#3D3C5F",
+    "regex": "#2B5A74"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/jilin-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/jilin-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

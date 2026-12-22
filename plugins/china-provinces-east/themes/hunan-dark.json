@@ -1,0 +1,57 @@
+{
+  "id": "hunan-dark",
+  "label": "湖南 · 峰林湘西（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0F1714",
+    "foreground": "#E7E8E8",
+    "primary": "#66C891",
+    "primaryForeground": "#0F1714",
+    "codeForeground": "#74BFED",
+    "sidebar": "#0C1210D9",
+    "card": "#1A211FDE",
+    "homeGlow": "#66C8911F",
+    "border": "#E7E8E824",
+    "cardBorder": "#66C8912E",
+    "link": "#74BFED",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#0C1210",
+    "cardStrong": "#1D2522",
+    "borderStrong": "#E7E8E84D",
+    "cardBorderStrong": "#66C8914D"
+  },
+  "syntax": {
+    "comment": "#999D9B",
+    "punctuation": "#B1B4B3",
+    "property": "#74BFED",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#66C891",
+    "constant": "#EA8678",
+    "number": "#EA8678",
+    "string": "#EC5C48",
+    "attrName": "#EB7F70",
+    "builtin": "#8BC7EC",
+    "operator": "#BCBEBE",
+    "variable": "#E7E8E8",
+    "attrValue": "#EC5C48",
+    "keyword": "#66C891",
+    "function": "#74BFED",
+    "className": "#9CCDEB",
+    "regex": "#8DD2AB"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hunan-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/hunan-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

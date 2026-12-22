@@ -1,0 +1,57 @@
+{
+  "id": "macau-light",
+  "label": "澳门 · 葡韵街巷（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#FAF3E3",
+    "foreground": "#26282A",
+    "primary": "#2550B0",
+    "primaryForeground": "#FAF3E3",
+    "codeForeground": "#2A7354",
+    "sidebar": "#EFEBE0D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#2550B01F",
+    "border": "#26282A24",
+    "cardBorder": "#2550B02E",
+    "link": "#2A7354",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#EFEBE0",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#26282A4D",
+    "cardBorderStrong": "#2550B04D"
+  },
+  "syntax": {
+    "comment": "#555553",
+    "punctuation": "#5B5B58",
+    "property": "#2A7354",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#2550B0",
+    "constant": "#685018",
+    "number": "#685018",
+    "string": "#856110",
+    "attrName": "#6D5316",
+    "builtin": "#29644C",
+    "operator": "#50514F",
+    "variable": "#26282A",
+    "attrValue": "#856110",
+    "keyword": "#2550B0",
+    "function": "#2A7354",
+    "className": "#295945",
+    "regex": "#254488"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/macau-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/macau-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

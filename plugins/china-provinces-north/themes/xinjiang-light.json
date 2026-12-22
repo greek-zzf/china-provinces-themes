@@ -1,0 +1,57 @@
+{
+  "id": "xinjiang-light",
+  "label": "新疆 · 天山雪湖（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F0F7FA",
+    "foreground": "#25292D",
+    "primary": "#13708F",
+    "primaryForeground": "#F0F7FA",
+    "codeForeground": "#54538D",
+    "sidebar": "#E5F0F5D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#13708F1F",
+    "border": "#25292D24",
+    "cardBorder": "#13708F2E",
+    "link": "#54538D",
+    "success": "#1E7A4C",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#E5F0F5",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25292D4D",
+    "cardBorderStrong": "#13708F4D"
+  },
+  "syntax": {
+    "comment": "#51565A",
+    "punctuation": "#585C60",
+    "property": "#54538D",
+    "deleted": "#B3261E",
+    "inserted": "#1E7A4C",
+    "tag": "#13708F",
+    "constant": "#81394F",
+    "number": "#81394F",
+    "string": "#A8405E",
+    "attrName": "#873A52",
+    "builtin": "#4B4B7A",
+    "operator": "#4E5256",
+    "variable": "#25292D",
+    "attrValue": "#A8405E",
+    "keyword": "#13708F",
+    "function": "#54538D",
+    "className": "#44446B",
+    "regex": "#185B72"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/xinjiang-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/xinjiang-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

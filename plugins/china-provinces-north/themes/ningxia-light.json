@@ -1,0 +1,57 @@
+{
+  "id": "ningxia-light",
+  "label": "宁夏 · 大漠黄河（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F6EFE3",
+    "foreground": "#25282A",
+    "primary": "#7E5E1F",
+    "primaryForeground": "#F6EFE3",
+    "codeForeground": "#0F6290",
+    "sidebar": "#F2E6DAD9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#7E5E1F1F",
+    "border": "#25282A24",
+    "cardBorder": "#7E5E1F2E",
+    "link": "#0F6290",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#F2E6DA",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25282A4D",
+    "cardBorderStrong": "#7E5E1F4D"
+  },
+  "syntax": {
+    "comment": "#535453",
+    "punctuation": "#595A58",
+    "property": "#0F6290",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#7E5E1F",
+    "constant": "#86322A",
+    "number": "#86322A",
+    "string": "#B0362A",
+    "attrName": "#8D322A",
+    "builtin": "#13567C",
+    "operator": "#4F504F",
+    "variable": "#25282A",
+    "attrValue": "#B0362A",
+    "keyword": "#7E5E1F",
+    "function": "#0F6290",
+    "className": "#174E6C",
+    "regex": "#634E22"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/ningxia-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/ningxia-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

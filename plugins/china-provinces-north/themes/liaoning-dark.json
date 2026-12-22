@@ -1,0 +1,57 @@
+{
+  "id": "liaoning-dark",
+  "label": "辽宁 · 红海滩（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1A1014",
+    "foreground": "#E8E7E8",
+    "primary": "#DDBB72",
+    "primaryForeground": "#1A1014",
+    "codeForeground": "#5D9FCC",
+    "sidebar": "#150D10D9",
+    "card": "#241B1FDE",
+    "homeGlow": "#DDBB721F",
+    "border": "#E8E7E824",
+    "cardBorder": "#DDBB722E",
+    "link": "#5D9FCC",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#150D10",
+    "cardStrong": "#281E22",
+    "borderStrong": "#E8E7E84D",
+    "cardBorderStrong": "#DDBB724D"
+  },
+  "syntax": {
+    "comment": "#999496",
+    "punctuation": "#B4B1B3",
+    "property": "#5D9FCC",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#DDBB72",
+    "constant": "#E88293",
+    "number": "#E88293",
+    "string": "#E8566F",
+    "attrName": "#E87A8D",
+    "builtin": "#79ADD2",
+    "operator": "#BFBCBE",
+    "variable": "#E8E7E8",
+    "attrValue": "#E8566F",
+    "keyword": "#DDBB72",
+    "function": "#5D9FCC",
+    "className": "#8EB8D6",
+    "regex": "#E0C895"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/liaoning-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/liaoning-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

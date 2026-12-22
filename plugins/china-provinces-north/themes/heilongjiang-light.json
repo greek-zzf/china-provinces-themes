@@ -1,0 +1,57 @@
+{
+  "id": "heilongjiang-light",
+  "label": "黑龙江 · 冰城极光（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F0F5FA",
+    "foreground": "#25292D",
+    "primary": "#1A7A50",
+    "primaryForeground": "#F0F5FA",
+    "codeForeground": "#23699A",
+    "sidebar": "#E5EFF2D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#1A7A501F",
+    "border": "#25292D24",
+    "cardBorder": "#1A7A502E",
+    "link": "#23699A",
+    "success": "#1E7A4C",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#E5EFF2",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25292D4D",
+    "cardBorderStrong": "#1A7A504D"
+  },
+  "syntax": {
+    "comment": "#51565A",
+    "punctuation": "#585C60",
+    "property": "#23699A",
+    "deleted": "#B3261E",
+    "inserted": "#1E7A4C",
+    "tag": "#1A7A50",
+    "constant": "#503E95",
+    "number": "#503E95",
+    "string": "#6247C2",
+    "attrName": "#53409D",
+    "builtin": "#235C84",
+    "operator": "#4E5256",
+    "variable": "#25292D",
+    "attrValue": "#6247C2",
+    "keyword": "#1A7A50",
+    "function": "#23699A",
+    "className": "#245374",
+    "regex": "#1D6246"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/heilongjiang-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/heilongjiang-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

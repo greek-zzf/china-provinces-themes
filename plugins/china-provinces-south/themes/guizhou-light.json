@@ -1,0 +1,57 @@
+{
+  "id": "guizhou-light",
+  "label": "贵州 · 苗岭蜡染（亮）",
+  "mode": "light",
+  "seeds": {
+    "background": "#F1F3F7",
+    "foreground": "#25282C",
+    "primary": "#2E56A8",
+    "primaryForeground": "#F1F3F7",
+    "codeForeground": "#B03E30",
+    "sidebar": "#E7EBF3D9",
+    "card": "#FFFFFFDE",
+    "homeGlow": "#2E56A81F",
+    "border": "#25282C24",
+    "cardBorder": "#2E56A82E",
+    "link": "#B03E30",
+    "success": "#1D764A",
+    "warning": "#8F5B00",
+    "error": "#B3261E",
+    "sidebarStrong": "#E7EBF3",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#25282C4D",
+    "cardBorderStrong": "#2E56A84D"
+  },
+  "syntax": {
+    "comment": "#525559",
+    "punctuation": "#585B5F",
+    "property": "#B03E30",
+    "deleted": "#B3261E",
+    "inserted": "#1D764A",
+    "tag": "#2E56A8",
+    "constant": "#55425E",
+    "number": "#55425E",
+    "string": "#6A4D73",
+    "attrName": "#594461",
+    "builtin": "#943A2F",
+    "operator": "#4E5155",
+    "variable": "#25282C",
+    "attrValue": "#6A4D73",
+    "keyword": "#2E56A8",
+    "function": "#B03E30",
+    "className": "#7F362F",
+    "regex": "#2B4883"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/guizhou-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/guizhou-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

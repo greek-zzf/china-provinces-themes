@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "china-provinces-south",
+  "displayName": "China Provinces · South 中国省份·南方与港澳台",
+  "description": "22 light and dark themes for 11 southern and western regions of China, with illustrated landmark wallpapers for Home and Chat.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Felix"
+  },
+  "homepage": "https://github.com/greek-zzf/china-provinces-themes#readme",
+  "repository": "https://github.com/greek-zzf/china-provinces-themes",
+  "license": "CC-BY-NC-4.0",
+  "logo": "logo.png",
+  "keywords": [
+    "theme",
+    "wallpaper",
+    "china",
+    "light",
+    "dark"
+  ]
+}

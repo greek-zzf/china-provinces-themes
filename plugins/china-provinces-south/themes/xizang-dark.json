@@ -1,0 +1,57 @@
+{
+  "id": "xizang-dark",
+  "label": "西藏 · 雪域经幡（暗）",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0B1322",
+    "foreground": "#E7E7E9",
+    "primary": "#4FAAEE",
+    "primaryForeground": "#0B1322",
+    "codeForeground": "#EC6058",
+    "sidebar": "#090F1BD9",
+    "card": "#161E2CDE",
+    "homeGlow": "#4FAAEE1F",
+    "border": "#E7E7E924",
+    "cardBorder": "#4FAAEE2E",
+    "link": "#EC6058",
+    "success": "#7ED9A4",
+    "warning": "#F2C76A",
+    "error": "#FF7B84",
+    "sidebarStrong": "#090F1B",
+    "cardStrong": "#1A212F",
+    "borderStrong": "#E7E7E94D",
+    "cardBorderStrong": "#4FAAEE4D"
+  },
+  "syntax": {
+    "comment": "#979AA1",
+    "punctuation": "#B0B2B7",
+    "property": "#EC6058",
+    "deleted": "#FF7B84",
+    "inserted": "#7ED9A4",
+    "tag": "#4FAAEE",
+    "constant": "#EDC478",
+    "number": "#EDC478",
+    "string": "#F0B548",
+    "attrName": "#EEC270",
+    "builtin": "#EB7B75",
+    "operator": "#BBBDC1",
+    "variable": "#E7E7E9",
+    "attrValue": "#F0B548",
+    "keyword": "#4FAAEE",
+    "function": "#EC6058",
+    "className": "#EA8F8B",
+    "regex": "#7DBCEC"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/xizang-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/xizang-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
