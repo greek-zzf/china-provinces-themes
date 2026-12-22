@@ -14,25 +14,15 @@ Antigravity 桌面版 v2.42.0 或更高。
 
 ## 安装
 
-从 [Releases](https://github.com/greek-zzf/china-provinces-themes/releases/latest) 下载其中一个压缩包到“下载”文件夹：
+1. 在[仓库页面](https://github.com/greek-zzf/china-provinces-themes)点 **Code** > **Download ZIP**，下载后解压。
+2. 把 `plugins` 文件夹里的三个文件夹复制到插件目录（没有这个目录就新建）：
+   - macOS / Linux：`~/.gemini/config/plugins/`
+   - Windows：`%USERPROFILE%\.gemini\config\plugins\`
+3. 完全退出 Antigravity 再打开，进入 Settings > Appearance 选择主题。
 
-- `china-provinces-themes-1.0.0.zip` — Home 壁纸带动画
-- `china-provinces-themes-1.0.0-static.zip` — 全部静态，省电
+直接克隆仓库的话，复制同样的三个文件夹即可。
 
-macOS / Linux:
-```sh
-mkdir -p ~/.gemini/config/plugins && unzip -o ~/Downloads/china-provinces-themes-1.0.0.zip -d ~/.gemini/config/plugins/
-```
-Windows (PowerShell):
-```powershell
-Expand-Archive -Force "$env:USERPROFILE\Downloads\china-provinces-themes-1.0.0.zip" "$env:USERPROFILE\.gemini\config\plugins"
-```
-
-然后完全退出 Antigravity 再打开，进入 Settings > Appearance 选择主题。
-
-用静态版时，把命令里的文件名换成带 `-static` 的那个。两个版本的文件夹名相同，后装的会覆盖先装的。
-
-直接克隆仓库的话，把 `plugins/` 里的三个文件夹复制到插件目录即可。
+`.gemini` 是隐藏文件夹：Mac 上在访达里按 Command + Shift + G 粘贴路径，Windows 把路径粘到资源管理器的地址栏。
 
 **卸载**：删掉插件目录里的三个 `china-provinces-*` 文件夹。
 
@@ -42,7 +32,7 @@ Expand-Archive -Force "$env:USERPROFILE\Downloads\china-provinces-themes-1.0.0.z
 
 ## 动画与耗电
 
-动画版的 Home 壁纸会持续占用 CPU（在没有显卡的测试环境里约为 1.1 个核心，实际电脑未测）。介意的话请用静态版。Chat 壁纸两个版本都是静态的。
+Home 壁纸的动画会持续占用 CPU（在没有显卡的测试环境里约为 1.1 个核心，实际电脑未测）。Chat 壁纸是静态的。
 
 ## 地区与主题
 

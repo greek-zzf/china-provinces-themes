@@ -14,25 +14,15 @@ Antigravity desktop app v2.42.0 or later.
 
 ## Install
 
-Download one zip from [Releases](https://github.com/greek-zzf/china-provinces-themes/releases/latest) into your Downloads folder:
+1. On the [repository page](https://github.com/greek-zzf/china-provinces-themes), choose **Code** > **Download ZIP**, then unzip it.
+2. Copy the three folders inside `plugins` into the plugin directory (create it if it is missing):
+   - macOS / Linux: `~/.gemini/config/plugins/`
+   - Windows: `%USERPROFILE%\.gemini\config\plugins\`
+3. Quit Antigravity completely, reopen it, then pick a theme under Settings > Appearance.
 
-- `china-provinces-themes-1.0.0.zip` — animated Home wallpapers
-- `china-provinces-themes-1.0.0-static.zip` — no animation, lower CPU use
+If you cloned the repository, copy the same three folders.
 
-macOS / Linux:
-```sh
-mkdir -p ~/.gemini/config/plugins && unzip -o ~/Downloads/china-provinces-themes-1.0.0.zip -d ~/.gemini/config/plugins/
-```
-Windows (PowerShell):
-```powershell
-Expand-Archive -Force "$env:USERPROFILE\Downloads\china-provinces-themes-1.0.0.zip" "$env:USERPROFILE\.gemini\config\plugins"
-```
-
-Quit Antigravity completely, reopen it, then pick a theme under Settings > Appearance.
-
-For the static build, use the `-static` file name in the command. Both builds use the same folder names, so the one installed last wins.
-
-If you cloned the repository, copy the three folders in `plugins/` into the plugin directory.
+`.gemini` is a hidden folder: in Finder press Command + Shift + G and paste the path; on Windows paste it into the File Explorer address bar.
 
 **Uninstall:** delete the three `china-provinces-*` folders.
 
@@ -42,7 +32,7 @@ A single plugin only showed 32 themes in testing, so the set is split by region.
 
 ## Animation and CPU
 
-Animated Home wallpapers use CPU all the time (about 1.1 cores in a test environment with no GPU; not measured on real hardware). Use the static build if that matters. Chat wallpapers are static in both builds.
+Animated Home wallpapers use CPU all the time (about 1.1 cores in a test environment with no GPU; not measured on real hardware). Chat wallpapers are static.
 
 ## Regions and themes
 
